@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Capybara Hydration",
+    "slug": "hydration-lock",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "hydrationlock",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#BDE7FF"
+      },
+      "package": "com.hydrationlock.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE"
+      ],
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Capybara Hydration needs the camera so you can prove you drank water with a live photo.",
+          "recordAudioAndroid": false
+        }
+      ],
+      "expo-notifications"
+    ]
+  }
+}

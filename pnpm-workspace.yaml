@@ -1,0 +1,3 @@
+# React Native's Android C++ build (CMake/ninja) breaks on pnpm's long
+# node_modules/.pnpm/... paths on Windows, so install a flat node_modules.
+nodeLinker: hoisted
